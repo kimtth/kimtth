@@ -1,9 +1,9 @@
 ﻿### Hello! 👋  
 
-- :basecampy: Repositories for micro-learning and IT reference.
+- :basecampy: micro-learning, IT reference & knowledge lib.
 - <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg"
      alt="LinkedIn"
-     width="20"> [LinkedIn](https://www.linkedin.com/in/taeho-kim-718020157) | :octocat: [Github](https://github.com/kimtth) [:whale:](https://gitranks.com/profile/kimtth/ranks)| :name_badge: [Credly(Badges)](https://www.credly.com/users/taeho-kim.16c9c429)| 📖 [Book Reviews](https://blog.aladin.co.kr/741579134)| <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" width="18" height="18" alt="Wikipedia"> [Wikipedia](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:%EC%9C%A0%EC%9D%B8%EC%9B%901)
+     width="20"> [LinkedIn](https://www.linkedin.com/in/taeho-kim-718020157) | :octocat: [GitHub](https://github.com/kimtth) [:whale:](https://gitranks.com/profile/kimtth/ranks)| :name_badge: [Badges](https://www.credly.com/users/taeho-kim.16c9c429)| 📖 [Reviews](https://blog.aladin.co.kr/741579134)| <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" width="18" height="18" alt="Wikipedia"> [Wikipedia](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:%EC%9C%A0%EC%9D%B8%EC%9B%901)
 <!-- 
 [![llm](https://img.shields.io/badge/llm-871-E53935?style=flat-square)](https://github.com/stars/kimtth/lists/llm) [![sw--dev](https://img.shields.io/badge/sw--dev-418-FB8C00?style=flat-square)](https://github.com/stars/kimtth/lists/sw-dev) [![data](https://img.shields.io/badge/data-104-FDD835?style=flat-square)](https://github.com/stars/kimtth/lists/data) [![industry](https://img.shields.io/badge/industry-96-43A047?style=flat-square)](https://github.com/stars/kimtth/lists/industry) [![etc](https://img.shields.io/badge/etc-50-1E88E5?style=flat-square)](https://github.com/stars/kimtth/lists/etc) [![ms](https://img.shields.io/badge/ms-213-8E24AA?style=flat-square)](https://github.com/stars/kimtth/lists/ms)
 --> 
@@ -15,7 +15,7 @@
 [![Github stats](https://github-readme-stats-vercel-hazel-nine.vercel.app/api?username=kimtth&hide=prs,contribs,issues&count_private=true&include_all_commits=true&show_icons=true&card_width=300&hide_title=true&line_height=30&cache_seconds=1000)](https://github.com/kimtth)  
 
 <details>  
-<summary>Expand: repository index by category</summary>  
+<summary>Expand: Index by category</summary>  
 
 <br/>  
 
