@@ -3,7 +3,7 @@
 - :basecampy: micro-learning, IT reference & knowledge lib.
 - <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg"
      alt="LinkedIn"
-     width="20"> [LinkedIn](https://www.linkedin.com/in/taeho-kim-718020157) | :octocat: [GitHub](https://github.com/kimtth) [:whale:](https://gitranks.com/profile/kimtth/ranks)| :name_badge: [Badges](https://www.credly.com/users/taeho-kim.16c9c429) | 📖 [Reviews](https://blog.aladin.co.kr/741579134) | 🌳 [Knowledge Tree](https://kimtth.github.io/learn-knowledge-tree/) | <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" width="18" height="18" alt="Wikipedia"> [Wikipedia](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:%EC%9C%A0%EC%9D%B8%EC%9B%901)
+     width="20"> [LinkedIn](https://www.linkedin.com/in/taeho-kim-718020157) | :octocat: [GitHub](https://github.com/kimtth) [:whale:](https://gitranks.com/profile/kimtth/ranks)| :name_badge: [Badges](https://www.credly.com/users/taeho-kim.16c9c429) | 📖 [Reviews](https://blog.aladin.co.kr/741579134) | <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" width="18" height="18" alt="Wikipedia"> [Wikipedia](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:%EC%9C%A0%EC%9D%B8%EC%9B%901) | 🌳 [Knowledge Tree](https://kimtth.github.io/learn-knowledge-tree/) 
 
 <!--  
 2025/07/22 A+ 
@@ -35,6 +35,7 @@
 [agent-pptify-kit](https://github.com/kimtth/agent-pptify-kit): Agent-driven toolkit for generating **editable PowerPoint slides**  
 [agent-reward-grpo](https://github.com/kimtth/agent-reward-grpo): Reward-driven agent tuning with **GRPO** to build adaptive, **learnable agents**      
 [agent-skill-100-lines-or-less](https://github.com/kimtth/agent-skill-100-lines-or-less): 🤏Minimal but effective AI **agent skill** definitions in **100 lines or less**.  
+[agent-sre-agent-demo-labs](https://github.com/kimtth/agent-sre-agent-demo-labs): **Azure SRE Agent** demos for onboarding, Foundry A2A, and monitoring.  
 [agent-to-agent-ms](https://github.com/kimtth/agent-to-agent-ms): **Agent-to-agent** interaction examples across multiple platforms and libraries in Microsoft  
 [sre-agent](https://github.com/kimtth/sre-agent): **Azure SRE Agent** issue and feedback hub for reliability operations.  
 [TinyTroupe](https://github.com/kimtth/TinyTroupe): [Mod] **LLM-powered** multiagent **persona simulation** for imagination enhancement and business insights.  
@@ -129,6 +130,7 @@
 
 #### Fabric, Power Platform & M365  
 
+[ms-copilot-studio-mcp-gateway-emulator](https://github.com/kimtth/ms-copilot-studio-mcp-gateway-emulator): 🌐 **Copilot Studio MCP gateway** emulator with **Entra ID** & **Foundry IQ**  
 [ms-fabric-agentic-banking-app](https://github.com/kimtth/ms-fabric-agentic-banking-app): Agentic **Banking** App with SQL in **Fabric** (OLTP/OLAP/Agent/Power BI)  
 [ms-fabric-auto-maintenance](https://github.com/kimtth/ms-fabric-auto-maintenance): End-to-end **automotive predictive maintenance** on Microsoft Fabric  
 [ms-fabric-data-agent-user-auth-delegation](https://github.com/kimtth/ms-fabric-data-agent-user-auth-delegation): Fabric Data Agent with **Delegated Access (RLS, CLS)**  
@@ -182,8 +184,9 @@
 [learn-anki-deck-es-fr-de-it-cn](https://github.com/kimtth/learn-anki-deck-es-fr-de-it-cn): **Anki decks**: ES / FR / DE / IT **A1→B2** / HSK 1→9  
 [learn-anything-knowledge-primer](https://github.com/kimtth/learn-anything-knowledge-primer): **Obsidian Augmented Knowledge Graph**: Britannica DVD, Wikimedia, and Wikipedia  
 [learn-bilingual-kr-jp-dict-audio](https://github.com/kimtth/learn-bilingual-kr-jp-dict-audio): **Bilingual** Learning Support by **TTS** / NLP / Translation  
-[learn-cosmopedia-dist](https://github.com/kimtth/learn-cosmopedia-dist): **Cosmopedia** combines entries from four encyclopedias into a single reference work.   
+[learn-cosmopedia-dist](https://github.com/kimtth/learn-cosmopedia-dist): 🏛️**Cosmopedia** combines entries from four encyclopedias into a single reference work.   
 [learn-intellectual-history](https://github.com/kimtth/learn-intellectual-history): Intellectual history books on **ideas** and the **modern mind** — notes  
+[learn-knowledge-tree](https://github.com/kimtth/learn-knowledge-tree): 🌳**Knowledge Tree** linking concepts, ideas, and people as part of Cosmopedia.  
 [learn-science-alpha-fold-note](https://github.com/kimtth/learn-science-alpha-fold-note): **AlphaFold** inputs, outputs, and **model architecture** — notes  
 [learn-science-companion-mindmap](https://github.com/kimtth/learn-science-companion-mindmap): **Science mindmap** — **college-level** science overview  
 [learn-science-general-relativity](https://github.com/kimtth/learn-science-general-relativity): **General Relativity** (General Theory of Relativity) — notes  
