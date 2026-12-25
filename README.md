@@ -165,8 +165,9 @@
 [agent-connected-vehicle-platform](https://github.com/kimtth/agent-connected-vehicle-platform): 🚗Agentic **Connected Vehicle** Platform — Agent **orchestration**, MCP, Avatar TTS  
 [agent-quant-stock-invest](https://github.com/kimtth/agent-quant-stock-invest): **Agent-based** stock analysis and **investment strategy** application (Agent Framework, AutoGen)  
 [craft-intelligence-investment-terminal](https://github.com/kimtth/craft-intelligence-investment-terminal): A investment research terminal with market charts, strategy backtesting.  
-[craft-IQ-compiler](https://github.com/kimtth/craft-IQ-compiler): **Local-first agent workspace** for chat, creation, and knowledge sharing — **Work IQ**, Fabric IQ, and Foundry IQ.  
+[craft-IQ-compiler-dist](https://github.com/kimtth/craft-IQ-compiler-dist): **Local-first agent workspace** for chat, creation, and knowledge sharing — **Work IQ**, Fabric IQ, and Foundry IQ.  
 [craft-meetily-lite](https://github.com/kimtth/craft-meetily-lite): Windows **screen recording** and **transcription** (Foundry Local & Azure Speech)   
+[craft-rusty-office-app-vscode](https://github.com/kimtth/craft-rusty-office-app-vscode): 🦀**Rusty Office** — **Rust**-built workspace for Office files, PDFs, mindmaps, and draw.i  
 [craft-zen-token-optimizer](https://github.com/kimtth/craft-zen-token-optimizer): **Agent instruction compression** with semantic checks — no labeled dataset needed.  
 [domain-finance-quant-sandbox](https://github.com/kimtth/domain-finance-quant-sandbox): **Quantitative finance** sandbox  
 [domain-virtual-buddies-neurodiverse](https://github.com/kimtth/domain-virtual-buddies-neurodiverse): **Copilot** for **neurodiverse** children — language learning and communication support.  
@@ -184,9 +185,10 @@
 [learn-anki-deck-es-fr-de-it-cn](https://github.com/kimtth/learn-anki-deck-es-fr-de-it-cn): **Anki decks**: ES / FR / DE / IT **A1→B2** / HSK 1→9  
 [learn-anything-knowledge-primer](https://github.com/kimtth/learn-anything-knowledge-primer): **Obsidian Augmented Knowledge Graph**: Britannica DVD, Wikimedia, and Wikipedia  
 [learn-bilingual-kr-jp-dict-audio](https://github.com/kimtth/learn-bilingual-kr-jp-dict-audio): **Bilingual** Learning Support by **TTS** / NLP / Translation  
-[learn-cosmopedia-dist](https://github.com/kimtth/learn-cosmopedia-dist): 🏛️**Cosmopedia** combines entries from four encyclopedias into a single reference work.   
+[learn-cosmopedia-cs-algo-pub](https://github.com/kimtth/learn-cosmopedia-cs-algo-pub): 🖥️**Cosmopedia** **Computer Science + Algorithms** encyclopedia (Korean & English)  
+[learn-cosmopedia-knowledge-tree](https://github.com/kimtth/learn-cosmopedia-knowledge-tree): 🌳**Knowledge Tree** linking concepts, ideas, and people as part of Cosmopedia.  
+[learn-cosmopedia-pub](https://github.com/kimtth/learn-cosmopedia-pub): 🏛️**Cosmopedia** combines entries from four encyclopedias into a single reference work.   
 [learn-intellectual-history](https://github.com/kimtth/learn-intellectual-history): Intellectual history books on **ideas** and the **modern mind** — notes  
-[learn-knowledge-tree](https://github.com/kimtth/learn-knowledge-tree): 🌳**Knowledge Tree** linking concepts, ideas, and people as part of Cosmopedia.  
 [learn-science-alpha-fold-note](https://github.com/kimtth/learn-science-alpha-fold-note): **AlphaFold** inputs, outputs, and **model architecture** — notes  
 [learn-science-companion-mindmap](https://github.com/kimtth/learn-science-companion-mindmap): **Science mindmap** — **college-level** science overview  
 [learn-science-general-relativity](https://github.com/kimtth/learn-science-general-relativity): **General Relativity** (General Theory of Relativity) — notes  
